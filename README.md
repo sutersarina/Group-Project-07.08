@@ -53,7 +53,6 @@ To update the listings archive by hand: `python sammeln.py`.
 | `sammeln.py` | Downloads the Flatfox listings and updates `archiv.csv` |
 | `archiv.csv` | Archive of the listings (updated daily) |
 | `kanton_sg.geojson` | Border of the canton (used to filter listings and draw the map) |
-| `streamlit_app.py` | Simple viewer and download of the archive |
 
 ## Limitations
 
